@@ -1,0 +1,5 @@
+Precio promedio real (test): USD 178,207
+Error promedio Modelo 1 (MAE): USD 14,289
+Error promedio Modelo 2 (MAE): USD 14,263
+Épocas Modelo 1: 48
+Épocas Modelo 2: 42
